@@ -1,0 +1,32 @@
+export interface ManagementInfo {
+  createBy: string
+  createTime: string
+  updateBy: string
+  updateTime: string
+  remark: string
+  userId: number
+  deptId: number
+  userName: string
+  nickName: string
+  email: string
+  phonenumber: string
+  contactPhonenumber: any
+  contactName: any
+  address: any
+  idCard: any
+  sex: string
+  age: number
+  avatar: string
+  password: string
+  status: string
+  delFlag: string
+  loginIp: string
+  loginDate: string
+  dept: any
+  roles: any
+  roleIds: any
+  postIds: any
+  roleId: any
+  buildingId: any
+  admin: boolean
+}

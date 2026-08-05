@@ -1,0 +1,101 @@
+{
+    "easycom": {
+        "^u-(.*)": "@/uview-ui/components/u-$1/u-$1.vue"
+    },
+    "pages": [{
+        "path": "pages/logo/load",
+        "style": {
+            "navigationBarTitleText": "tabbar",
+            "navigationStyle": "custom"
+        }
+    }, {
+        "path": "pages/index/tabbar",
+        "style": {
+            "navigationBarTitleText": "tabbar",
+            "navigationStyle": "custom"
+        }
+    }, {
+        "path": "pages/logo/login",
+        "style": {
+            "navigationBarTitleText": "tabbar",
+            "navigationStyle": "custom"
+        }
+    }, {
+        "path": "pages/logo/register",
+        "style": {
+            "navigationBarTitleText": "tabbar",
+            "navigationStyle": "custom"
+        }
+    }, {
+        "path": "pages/logo/privacy",
+        "style": {
+            "navigationBarTitleText": "隐私政策"
+        }
+    }, {
+        "path": "pages/logo/user",
+        "style": {
+            "navigationBarTitleText": "用户协议"
+        }
+    }, {
+        "path": "pages/logo/forgePassword",
+        "style": {
+            "navigationBarTitleText": "tabbar",
+            "navigationStyle": "custom"
+        }
+    }, {
+        "path": "pages/seniorManagement/detail",
+        "style": {
+            "navigationBarTitleText": "tabbar",
+            "navigationStyle": "custom"
+        }
+    }, {
+        //长辈信息
+        "path": "pages/seniorManagement/elderlyInformation",
+        "style": {
+            "navigationBarTitleText": "tabbar",
+            "navigationStyle": "custom"
+        }
+
+    }, {
+        //警报处理
+        "path": "pages/alarmCenter/alarmProcessing",
+        "style": {
+            "navigationBarTitleText": "tabbar",
+            "navigationStyle": "custom"
+        }
+    }, {
+        //处理结果
+        "path": "pages/alarmCenter/result",
+        "style": {
+            "navigationBarTitleText": "tabbar",
+            "navigationStyle": "custom"
+        }
+    }, {
+        "path": "pages/buildingManagement/buildList",
+        "style": {
+            "navigationBarTitleText": "tabbar",
+            "navigationStyle": "custom"
+        }
+
+    }, {
+        "path": "pages/index1/tabbar",
+        "style": {
+            "navigationBarTitleText": "tabbar",
+            "navigationStyle": "custom"
+        }
+    }, {
+        "path": "pages/business/playback",
+        "style": {
+            "navigationBarTitleText": "tabbar",
+            "navigationStyle": "custom"
+        }
+
+    }],
+    "subPackages": [],
+    "globalStyle": {
+        "navigationBarTextStyle": "black",
+        "navigationBarTitleText": "uni-app",
+        "navigationBarBackgroundColor": "#F8F8F8",
+        "backgroundColor": "#F8F8F8"
+    }
+}

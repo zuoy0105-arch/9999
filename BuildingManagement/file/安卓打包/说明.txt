@@ -1,0 +1,3 @@
+密码 wsw13140
+证书别名 AwakeAI
+安卓包名 uni.UNI3D0110E
